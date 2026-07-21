@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-ivory: #F8F6F2;
+    --card-white: #FFFFFF;
+    --primary-mocha: #8C6A52;
+    --primary-mocha-hover: #6F513D;
+    --secondary-beige: #DCCBB8;
+    --accent-terracotta: #C97C5D;
+    --text-main: #222222;
+    --text-muted: #666666;
+    --border-color: #EAE6E0;
+    --success-green: #5B8A72;
+    --error-red: #D9534F;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-ivory);
+    color: var(--text-main);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-serif-luxury {
+    font-family: 'Playfair Display', serif;
+  }
+
+  button, .font-button-luxury {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+/* Custom scrollbar for luxury look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F6F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #DCCBB8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8C6A52;
+}
+
+/* Glassmorphism class */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(234, 230, 224, 0.8);
+}
+
+.glass-panel-dark {
+  background: rgba(34, 34, 34, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(140, 106, 82, 0.3);
+}
+
+/* Shimmer / Skeleton Animation */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, #EAE6E0 25%, #F8F6F2 50%, #EAE6E0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.8s infinite;
+}
